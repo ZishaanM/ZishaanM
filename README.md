@@ -1,4 +1,4 @@
-## Hi, I'm Zishaan 👋
+## Hi, I'm Zishaan
 
 Analytics (B.A.) student at UC Berkeley, Department of IEOR, Class of [YEAR].
 
