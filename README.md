@@ -1,6 +1,6 @@
 ## Hi, I'm Zishaan
 
-Analytics (B.A.) student at UC Berkeley, Department of IEOR, Class of [YEAR].
+Analytics (B.A.) student at UC Berkeley, Department of IEOR, Class of 2030.
 
 I'm interested in software, data, and quant internships.
 
@@ -11,6 +11,6 @@ A few projects:
 - [clas12-ftof-efficiency-gui](https://github.com/ZishaanM/clas12-ftof-efficiency-gui): CustomTkinter desktop app for plotting CLAS12 detector efficiency data
 - [ff-projection-analysis](https://github.com/ZishaanM/ff-projection-analysis): pandas analysis comparing ESPN fantasy football projections with actual points (still in progress)
 
-Reach me at zishaan.mahmood@berkeley.edu · [LinkedIn](https://www.linkedin.com/in/zmahmo)
+Reach me at zmahmood@berkeley.edu · [LinkedIn](https://www.linkedin.com/in/zmahmo)
 
 Thanks for stopping by!
